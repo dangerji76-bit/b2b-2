@@ -1,0 +1,1 @@
+import Link from"next/link";export default function NotFound(){return <section className="page-hero"><div className="container"><div className="eyebrow dark">404 / NOT FOUND</div><h1>This page isn't<br/><em>in the topology.</em></h1><p>The address may have changed or the page may not exist.</p><Link className="button button-primary" href="/">Return home</Link></div></section>}

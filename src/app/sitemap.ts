@@ -1,0 +1,1 @@
+import type{MetadataRoute}from"next";import{policies}from"@/lib/data";export default function sitemap():MetadataRoute.Sitemap{const b="https://easyitsetup.com";return["","/guides","/process","/about","/enquiry","/policies",...policies.map(([s])=>`/policies/${s}`)].map(p=>({url:b+p,lastModified:new Date(),changeFrequency:"monthly",priority:p===""?1:.7}))}
